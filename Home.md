@@ -2,3 +2,5 @@
 * # [HW2](HW2.md)
 * # [HW3](HW3.md)
 * # [HW4](HW4.md)
+* # [Mid Term](MidTerm.md)
+* # [Final](Final.md)
