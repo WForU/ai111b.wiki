@@ -17,7 +17,7 @@ Rules and Principles :
 
 Code : 
 
-```
+``` py
 import openai
 
 def translate_text(text, source_language, target_language):
@@ -63,7 +63,7 @@ else:
 
 Result : 
 
-```
+``` py
 Enter the text to translate: Hello, how are you?
 Enter the source language (en or zh): en
 Translation (zh-Hant): 你好，你好嗎？
