@@ -4,7 +4,7 @@ The traveling salesman problem (TSP) is an algorithmic problem tasked with findi
 
 ## Code : 
 
-```
+``` py
 import random
 import math
 
