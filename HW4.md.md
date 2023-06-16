@@ -2,7 +2,7 @@
 
 ## Code : 
 
-```
+``` py
 import openai
 
 def translate_text(text, target_language):
