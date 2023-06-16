@@ -8,7 +8,7 @@ Given a maze represented as a grid, with some cells blocked and some cells open,
 
 ## Code : 
 
-```
+``` py
 from collections import deque
 
 def is_valid_move(maze, visited, row, col):
@@ -79,7 +79,7 @@ else:
 
 Result : 
 
-```
+``` py
 Path found:
 S x x x x x
 . # # x . x
